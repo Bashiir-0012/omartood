@@ -1,0 +1,26 @@
+# 4) Dictionaries
+student = {
+    "name": "Bashir",
+    "age": 22,
+    "major": "Computer Science"
+}
+
+student["email"] = "bashir@gmail.com"
+
+student_backup = student.copy()
+
+student.pop("age")
+student.clear()
+
+print(student_backup.keys())
+print(student_backup.items())
+print(len(student_backup))
+
+# classroom list of dictionaries
+classroom = [
+    {"name": "Ali", "age": 20},
+    {"name": "Hassan", "age": 21},
+    {"name": "Amina", "age": 19}
+]
+
+print("Second student:", classroom[1]["name"])
